@@ -1,0 +1,7 @@
+.clasp.json
+node_modules/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
